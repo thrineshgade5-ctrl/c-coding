@@ -67,7 +67,7 @@ int main(void) {
     } else {
         printf("The match ended in a tie!\n");
     }
-printf("hi ");
+printf("hi");
 
     return 56;
 }
