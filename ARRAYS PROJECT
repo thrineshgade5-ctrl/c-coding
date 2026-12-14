@@ -1,21 +1,21 @@
 #include <stdio.h>
-void main()
+int main()
 {
     int i,size,arr[100],temp,choice,sum=0,fact=1,j;
-    printf("MENU\n");
+    printf("============MENU===============\n");
     printf("1: Displaying entered elements\n");
     printf("2: finding sum of all elements\n");
     printf("3: factorial of your elements\n");
     printf("4: sorting in accending order\n");
     printf("5: sorting in decending order \n");
-printf("6:largest element\n");
-printf("7:smallest element\n");
-printf("8: Fibonacci sires");
-printf("9: to print positive elements from array" );
-printf("10: to print negative element form array");
-    printf("Enter your choice\n");
+    printf("6:largest element\n");
+    printf("7:smallest element\n");
+    printf("8: Fibonacci sires\n");
+    printf("9: to print positive elements from array\n" );
+    printf("10: to print negative element form array\n");
+    printf("Enter your choice: ");
     scanf("%d",&choice);
-    printf("enter size");
+    printf("\nenter size: ");
     scanf("%d",&size);
     switch(choice)
     {
@@ -96,7 +96,7 @@ printf("10: to print negative element form array");
         {
             printf("%d ",arr[i]);
         }
-        break;
-case 6:
+        break; 
+   
     }
 }
