@@ -1,5 +1,102 @@
-//hi
-//003
-printf("hi");
-printf("hello Akshay");
-printf("");
+#include <stdio.h>
+void main()
+{
+    int i,size,arr[100],temp,choice,sum=0,fact=1,j;
+    printf("MENU\n");
+    printf("1: Displaying entered elements\n");
+    printf("2: finding sum of all elements\n");
+    printf("3: factorial of your elements\n");
+    printf("4: sorting in accending order\n");
+    printf("5: sorting in decending order \n");
+printf("6:largest element\n");
+printf("7:smallest element\n");
+printf("8: Fibonacci sires");
+printf("9: to print positive elements from array" );
+printf("10: to print negative element form array");
+    printf("Enter your choice\n");
+    scanf("%d",&choice);
+    printf("enter size");
+    scanf("%d",&size);
+    switch(choice)
+    {
+    case 1:
+        for(i=0; i<size; i++)
+        {
+            printf("enter element %d ",i+1);
+            scanf("%d",&arr[i]);
+        }
+        printf("your elements are as follows\n");
+        for(i=0; i<size; i++)
+        {
+            printf("%d ",arr[i]);
+        }
+        break;
+    case 2:
+        for (i=0; i<size; i++)
+        {
+            printf("enter element %d\n",i+1);
+            scanf("%d",&arr[i]);
+            sum+=arr[i];
+        }
+        printf("the sum of your elements is %d\n",sum);
+        break;
+    case 3:
+        for (i=0; i<size; i++)
+        {
+            printf("enter element %d\n",i+1);
+            scanf("%d",&arr[i]);
+            fact*=arr[i];
+        }
+        printf("the factorial of your elements is %d",fact);
+        break;
+    case 4:
+        for (i=0; i<size; i++)
+        {
+            printf("enter element %d",i+1);
+            scanf("%d",&arr[i]);
+        }
+        for (i=0; i<size; i++)
+        {
+            for(j=0; j<size-1-i; j++)
+            {
+                if(arr[j]>arr[j+1])
+                {
+                    temp=arr[j];
+                    arr[j]=arr[j+1];
+                    arr[j+1]=temp;
+                }
+            }
+        }
+        printf("the sorted array in accending order is as follows\n");
+        for(i=0; i<size; i++)
+        {
+            printf("%d ",arr[i]);
+        }
+        break;
+    case 5:
+        for (i=0; i<size; i++)
+        {
+            printf("enter element %d",i+1);
+            scanf("%d",&arr[i]);
+        }
+        for (i=0; i<size; i++)
+        {
+            for(j=0; j<size-1-i; j++)
+            {
+                if(arr[j]>arr[j+1])
+                {
+                    temp=arr[j];
+                    arr[j]=arr[j+1];
+                    arr[j+1]=temp;
+                }
+            }
+        }
+        printf("sorted array in decending order is as follows\n");
+        for(i=size; i>=0; i--)
+        {
+            printf("%d ",arr[i]);
+        }
+        break;
+case 6:
+    }
+}
