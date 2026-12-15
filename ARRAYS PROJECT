@@ -15,15 +15,15 @@ int main()
     printf("8: Fibonacci sires\n");
     printf("9: to print positive elements from array\n" );
     printf("10: to print negative element form array\n");
-    printf("11. for exit");
-    printf("=============================================\n")
+    printf("11. for exit\n");
+    printf("=============================================\n");
     printf("Enter your choice: ");
     scanf("%d",&choice);
-if(choice!=11)
-{
-    printf("\nenter size: ");
-    scanf("%d",&size);
-}
+    if(choice!=11)
+    {
+     printf("\nenter size: ");
+     scanf("%d",&size);
+    }
     switch(choice)
     {
     case 1:
@@ -184,5 +184,5 @@ case 8:
         break;
     }
   }while(choice!=11);
-  printf("============thank youfor visiting our site================")
+  printf("\n============thank youfor visiting our site================");
 }
