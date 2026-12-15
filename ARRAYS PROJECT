@@ -188,8 +188,13 @@ case 8:
         break;
     }
     printf("\n");
-    clrscr();
+    count++;
+    if(count%2==0)
+    {
+    	clrscr();
+    }
   }while(choice!=11);
+  
   
   printf("\n============thank youfor visiting our site================");
 }
