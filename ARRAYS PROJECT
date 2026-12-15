@@ -134,4 +134,5 @@ int main()
      printf("the smallest element is: %d\n", small);
       break;
     }
+printf("I am Neeraj..Siya entry");
 }
