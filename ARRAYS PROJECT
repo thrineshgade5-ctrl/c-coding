@@ -16,11 +16,14 @@ int main()
     printf("9: to print positive elements from array\n" );
     printf("10: to print negative element form array\n");
     printf("11. for exit");
-    printf("=============================================")
+    printf("=============================================\n")
     printf("Enter your choice: ");
     scanf("%d",&choice);
+if(choice!=11)
+{
     printf("\nenter size: ");
     scanf("%d",&size);
+}
     switch(choice)
     {
     case 1:
