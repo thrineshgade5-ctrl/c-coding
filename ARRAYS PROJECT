@@ -2,6 +2,8 @@
 int main()
 {
     int i,size,arr[100],temp,choice,sum=0,fact=1,j;
+    do
+    {
     printf("============MENU===============\n");
     printf("1: Displaying entered elements\n");
     printf("2: finding sum of all elements\n");
@@ -13,6 +15,8 @@ int main()
     printf("8: Fibonacci sires\n");
     printf("9: to print positive elements from array\n" );
     printf("10: to print negative element form array\n");
+    printf("11. for exit");
+    printf("=============================================")
     printf("Enter your choice: ");
     scanf("%d",&choice);
     printf("\nenter size: ");
@@ -176,4 +180,6 @@ case 8:
        }
         break;
     }
+  }while(choice!=11);
+  printf("============thank youfor visiting our site================")
 }
