@@ -133,5 +133,47 @@ int main()
      }
      printf("the smallest element is: %d\n", small);
       break;
+case 8:
+        arr[0]=0;
+        arr[1]=1;
+        for(i=2;i<size;i++)
+        {
+        	arr[i]=arr[i-2]+arr[i-1];
+        }
+        printf("the fibanacci series is: ");
+        for(i=0;i<size;i++)
+        {
+        	printf("%d ", arr[i]);
+        }
+        case 9 :
+        for (i=0; i<size; i++)
+        {
+            printf("enter element %d: ",i+1);
+            scanf("%d",&arr[i]);
+        }
+        printf("the positive elements are: \n");
+       for (i=0; i<size; i++)
+       {
+       	if(arr[i]>0)
+       	{
+	       	printf("%d ",arr[i]);
+	       }
+       }
+       break;
+	    case 10 :
+        for (i=0; i<size; i++)
+        {
+            printf("enter element %d: ",i+1);
+            scanf("%d",&arr[i]);
+        }
+        printf("the negative elements are: \n");
+       for (i=0; i<size; i++)
+       {
+       	if(arr[i]<0)
+       	{
+	       	printf("%d ",arr[i]);
+	       }
+       }
+        break;
     }
 }
