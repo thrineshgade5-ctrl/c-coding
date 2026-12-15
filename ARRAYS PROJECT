@@ -99,23 +99,37 @@ int main()
         break; 
    case 6:
        int large;
-       large=arr[0]
-       for(i=0;i<n;i++)
+       large=arr[0];
+       for (i=0; i<size; i++)
+        {
+            printf("enter element %d",i+1);
+            scanf("%d",&arr[i]);
+        }
+       for(i=0;i<size;i++)
        {
-         if(arr[i]>are[0])
+         if(arr[i]>arr[0])
          {
-           large=a[i];
+           large=arr[i];
          }
        }
+       printf("the largest element is: %d\n", large);
+        break;
   case 7:
      int small;
      small=arr[0];
-     for(i<0;i<n;i++)
+    for (i=0; i<size; i++)
+        {
+            printf("enter element %d",i+1);
+            scanf("%d",&arr[i]);
+        }
+     for(i<0;i<size;i++)
      {
-       if(arr[i]<are[0]
+       if(arr[i]<arr[0])
        {
          small=arr[i];
        }
      }
+     printf("the smallest element is: %d\n", small);
+      break;
     }
 }
